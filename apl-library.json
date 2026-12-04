@@ -1,0 +1,20 @@
+{
+  "name": "runpod",
+  "package": "runpod",
+  "version": "1.0.0",
+  "title": "مكتبة runpod — مكتبة runpod للغة APL للغة APL",
+  "description": "مكتبة runpod للغة APL. كلمات عربية للغة APL تلف حزمة runpod.",
+  "entry": "runpod_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "runpod"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "runpod"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-runpod"
+}
