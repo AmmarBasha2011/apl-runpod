@@ -3,7 +3,7 @@
  "package": "runpod",
  "version": "1.0.0",
  "title": "مكتبة runpod للغة APL",
- "description": "مكتبة runpod للغة APL. كلمات عربية للغة APL تلف حزمة runpod.",
+ "description": "تشغيل الأحمال على السحابة عبر Runpod بأسماء عربية: العمال والطوابير.",
  "entry": "runpod_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
